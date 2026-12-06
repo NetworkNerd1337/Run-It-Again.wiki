@@ -1,7 +1,7 @@
 # Roadmap
 
 Where Run It Again goes from here. Nothing here is
-promised — it is a list of things worth doing, in no
+promised, it is a list of things worth doing, in no
 particular order.
 
 ## Near term
@@ -29,8 +29,8 @@ particular order.
   `--check --diff` on a pull request, and the drift
   report that tells you the fleet moved.
 - **A lab on testing roles with Molecule.** The role
-  test that catches the Lab 04 bug — a role that works
-  on one host and breaks on another — before the role
+  test that catches the Lab 04 bug (a role that works
+  on one host and breaks on another) before the role
   ships.
 - **A lab on facts and conditionals.** Use a gathered
   fact to decide what a node needs, and the fact that
@@ -38,11 +38,11 @@ particular order.
 
 ## Out of scope
 
-- Production fleet management guides — this is a lab,
+- Production fleet management guides; this is a lab,
   not an operations runbook.
-- Real infrastructure — every lab runs on the learner's
+- Real infrastructure: every lab runs on the learner's
   own laptop, against containers they own.
-- A second reference fleet — one fleet, well understood,
+- A second reference fleet: one fleet, well understood,
   beats two fleets half understood.
 
 The full roadmap is in [ROADMAP.md](../../ROADMAP.md) in

@@ -1,7 +1,7 @@
-# Lab 00 — Setup
+# Lab 00: Setup
 
 Get the fleet running and prove Ansible can reach it.
-Nothing here breaks anything — this lab is the ground
+Nothing here breaks anything; this lab is the ground
 the other labs stand on.
 
 ## What you build
@@ -24,7 +24,7 @@ a monitor node.
 
 ## The bootstrap quirk
 
-Ansible needs Python on the target to run its modules —
+Ansible needs Python on the target to run its modules,
 and a fresh target has no Python yet. The way in is the
 `raw` module, which runs a plain shell command over SSH
 with no Python on the far end:
@@ -34,7 +34,7 @@ ansible all -m raw -a "which python3 || (apt-get update && apt-get install -y py
 ```
 
 The fleet's containers ship with Python preinstalled, so
-you will not need this step here — but a bare server
+you will not need this step here, but a bare server
 will, and this is the move to remember.
 
 ## Steps
@@ -43,7 +43,7 @@ will, and this is the move to remember.
    `python3 -m venv .venv` then
    `.venv/bin/pip install -r requirements.txt`.
 2. Start the fleet: `docker compose up -d`.
-3. Wait for SSH to answer (poll, do not guess — see
+3. Wait for SSH to answer (poll, do not guess, see
    [Home](Home) for the loop).
 4. Copy your SSH key to each node, or use the demo
    password `ansible-demo` (demo value only).
@@ -60,4 +60,4 @@ It checks the inventory lists four hosts in three
 groups, every playbook passes `--syntax-check`, and the
 seed data matches the fleet.
 
-Next: [Lab 01 — First playbook](Lab-01-First-Playbook)
+Next: [Lab 01: First playbook](Lab-01-First-Playbook)

@@ -1,4 +1,4 @@
-# Lab 04 — Roles
+# Lab 04: Roles
 
 Refactor the mess into roles. Learn what a role is, how
 it is laid out, and why a task that only works on one
@@ -19,7 +19,7 @@ roles/web/
 
 A playbook that uses roles says what the fleet is, not
 how to build it: `roles: [web]` on the `web` group.
-The role is reusable because it never names a host —
+The role is reusable because it never names a host,
 it describes a kind of machine, not a particular one.
 
 Use `inventory_hostname` in templates and file contents
@@ -30,7 +30,7 @@ use it to decide whether a task runs.
 
 The web role's config task has
 `when: inventory_hostname == 'web01'`. The role still
-runs on every web node — and does nothing on any of
+runs on every web node, and does nothing on any of
 them except the first. The run then fails on the
 second web node at the "Enable the fleet site" task,
 because the file the symlink points at was never
@@ -38,7 +38,7 @@ created. The error is about the link; the cause is
 the skipped task above it. Look at the recap: the
 second web node shows `skipped=2`, and one of those
 skipped tasks is the config deploy. A skipped task is
-not a failure — and the failure it causes lands
+not a failure, and the failure it causes lands
 somewhere else, wearing a different error message.
 
 ## The fix
@@ -54,7 +54,7 @@ python labs/04-roles/verify.py
 ```
 
 It runs the site playbook against a stand-in fleet with
-two web nodes and checks both got the site config — and
+two web nodes and checks both got the site config, and
 that the db and monitor roles ran too.
 
-Next: [Lab 05 — Drift](Lab-05-Drift)
+Next: [Lab 05: Drift](Lab-05-Drift)

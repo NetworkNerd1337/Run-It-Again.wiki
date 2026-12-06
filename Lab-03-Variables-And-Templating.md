@@ -1,7 +1,7 @@
-# Lab 03 — Variables and templating
+# Lab 03: Variables and templating
 
 One playbook, three environments. Learn variables,
-group_vars, and Jinja2 templates — and learn how a
+group_vars, and Jinja2 templates, and learn how a
 hardcoded value in a template leaks production into
 dev.
 
@@ -34,7 +34,7 @@ directory and silently ignores the file.
 The template hardcodes the production values:
 `ENV=prod` and `DB_HOST=db-prod.example.test`. The
 playbook still runs green, and the file it writes looks
-plausible — a dev node pointing at the production
+plausible, a dev node pointing at the production
 database is the quietest way to ruin a morning.
 
 ## The fix
@@ -53,4 +53,4 @@ python labs/03-variables-templating/verify.py
 It renders both environments against a stand-in fleet
 and checks each file carries only its own values.
 
-Next: [Lab 04 — Roles](Lab-04-Roles)
+Next: [Lab 04: Roles](Lab-04-Roles)

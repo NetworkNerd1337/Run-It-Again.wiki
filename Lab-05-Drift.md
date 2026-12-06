@@ -1,8 +1,8 @@
-# Lab 05 — Drift
+# Lab 05: Drift
 
 Someone changed a file by hand on a node. Learn how to
 spot that with check mode and diff, and how to bring
-the node back — and why a playbook written with `shell`
+the node back, and why a playbook written with `shell`
 cannot see drift at all.
 
 ## The concept
@@ -10,7 +10,7 @@ cannot see drift at all.
 Ansible's promise is that the playbook is the truth
 about the fleet. But real places get edited by hand:
 someone SSHes in, tweaks a config to fix an incident,
-and never writes it down. That is **drift** — the node
+and never writes it down. That is **drift**; the node
 no longer matches the playbook.
 
 Check mode finds it. Run a playbook with `--check` and
@@ -24,7 +24,7 @@ That only works when the playbook uses modules that
 know how to compare. A `template` task compares the
 rendered file with the file on disk, so check mode sees
 the difference. A `shell` task cannot compare anything
-— in check mode it is skipped entirely, so the recap
+in check mode it is skipped entirely, so the recap
 says `changed=0` and the drift sits there invisible.
 
 ## What breaks
@@ -50,4 +50,4 @@ It deploys the config against a stand-in fleet, drifts
 the file by hand, and checks that check mode sees the
 drift and a real run repairs it.
 
-Next: [Lab 06 — Secrets and vault](Lab-06-Secrets-And-Vault)
+Next: [Lab 06: Secrets and vault](Lab-06-Secrets-And-Vault)

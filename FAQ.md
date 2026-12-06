@@ -3,7 +3,7 @@
 ## Do I need Docker?
 
 Yes, for the live fleet: the nodes run in containers.
-The verify scripts and the tests do not need it — they
+The verify scripts and the tests do not need it; they
 run Ansible against a local stand-in fleet.
 
 ## Do I need to know Ansible already?
@@ -14,8 +14,8 @@ Some YAML and a little command line helps.
 
 ## How long does a lab take?
 
-About 30–45 minutes each. The capstone takes a bit
-longer — it is five bugs at once.
+About 30 to 45 minutes each. The capstone takes a bit
+longer, it is five bugs at once.
 
 ## Why are there two web nodes?
 
@@ -27,7 +27,7 @@ would never catch it.
 ## What is the stand-in fleet?
 
 The verify scripts map each fleet host to localhost
-with its own temp root and run the playbook for real —
+with its own temp root and run the playbook for real,
 templates render, recaps report changed counts, check
 mode shows diffs. Package installs and service restarts
 are turned off in the stand-in; those need the real
@@ -43,7 +43,7 @@ distinction.
 
 ## Can I run the labs against a real fleet?
 
-The playbooks are written for the lab fleet — four
+The playbooks are written for the lab fleet, four
 containers on your laptop. Pointing them at real
 servers would need a real inventory, real credentials,
 and a real vault password. The labs teach the

@@ -9,9 +9,16 @@ The wiki is a mirror of `docs/wiki/` in the repo. The
 pages into the GitHub wiki on every push to main that
 touches `docs/wiki/`, and on manual dispatch.
 
-Never edit pages in the wiki editor on GitHub — the
+Never edit pages in the wiki editor on GitHub; the
 next push overwrites them. To change a page, edit the
 file in `docs/wiki/` and open a pull request.
+
+## The sidebar and footer
+
+`_Sidebar.md` is the navigation shown on every page, and
+`_Footer.md` is the line at the bottom of every page. Neither one
+has a Next link, and neither is part of the Next chain. When you
+add a page, add it to the sidebar too.
 
 ## The Next chain
 

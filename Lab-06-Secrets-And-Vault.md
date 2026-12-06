@@ -1,4 +1,4 @@
-# Lab 06 — Secrets and vault
+# Lab 06: Secrets and vault
 
 The database password is sitting in plain text. Learn
 Ansible Vault: encrypt the secret, keep it out of the
@@ -7,7 +7,7 @@ value.
 
 ## The concept
 
-Every fleet has secrets — database passwords, API keys,
+Every fleet has secrets: database passwords, API keys,
 tokens. The wrong place for them is the repo: a password
 in a playbook or a variables file is a password in git
 history, which is a password forever. The right place is
@@ -19,7 +19,7 @@ AES256 blob; inside, in plaintext, is `db_password`. Run
 a playbook that needs it with `--ask-vault-pass` (or
 `--vault-password-file`). The playbook reads
 `{{ db_password }}`, Ansible decrypts it in memory, and
-the value lands only in the deployed file on the node —
+the value lands only in the deployed file on the node,
 mode `0600`.
 
 The vault lives outside `group_vars` on purpose: a vault
@@ -45,7 +45,7 @@ Two rules cover most secret mistakes:
 The secrets playbook writes a hardcoded password
 straight into the deployed file instead of reading the
 vault variable. The vault still exists, the playbook
-just stopped using it — and the secret sits in the
+just stopped using it, and the secret sits in the
 playbook, in plain text, in the repo, in git history.
 
 ## The fix
@@ -63,7 +63,7 @@ python labs/06-secrets-vault/verify.py
 
 It decrypts the vault, runs the playbook against a
 stand-in fleet, and checks the deployed file holds the
-vault secret — and that the hardcoded password appears
+vault secret, and that the hardcoded password appears
 nowhere in the repo.
 
-Next: [Capstone — The rebuild](Capstone-The-Rebuild)
+Next: [Capstone. The rebuild](Capstone-The-Rebuild)

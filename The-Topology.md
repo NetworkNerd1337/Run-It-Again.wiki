@@ -33,7 +33,7 @@ all:
 
 The control node is your laptop. Ansible connects to
 each node over SSH on its mapped port. All ports are
-loopback-only — nothing in the fleet is reachable from
+loopback-only, nothing in the fleet is reachable from
 outside your laptop.
 
 ## Group variables
@@ -41,11 +41,11 @@ outside your laptop.
 `inventory/group_vars/` holds the variables, split by
 group:
 
-- `all/main.yml` — the environments (`app_envs`: dev,
+- `all/main.yml`: the environments (`app_envs`: dev,
   staging, prod) and the current one (`app_env`, default
   `dev`).
-- `all/vars.yml` — shared values.
-- `web.yml`, `db.yml`, `monitor.yml` — per-group values.
+- `all/vars.yml`: shared values.
+- `web.yml`, `db.yml`, `monitor.yml`, per-group values.
 
 The vault lives outside `group_vars`, at
 `inventory/vault.yml`, and is loaded only by the
@@ -58,7 +58,7 @@ Group_vars load in a defined order: `group_vars/all/`
 files load alphabetically, and a group file overrides
 `all`. One gotcha: if both `group_vars/all.yml` and
 `group_vars/all/` exist, Ansible loads only the
-directory and silently ignores the file — so this repo
+directory and silently ignores the file, so this repo
 keeps everything inside the directory.
 
 ## The stand-in fleet
@@ -67,7 +67,7 @@ The verify scripts and the tests do not need Docker or
 a live fleet. `fleet/runner.py` maps each host to
 localhost with `ansible_connection=local` and its own
 temp root, copies the repo's group_vars into a temp
-inventory, and runs the playbook for real — templates
+inventory, and runs the playbook for real, templates
 render, recaps report changed counts, check mode shows
 diffs. Package installs and service restarts are turned
 off in the stand-in (`manage_packages=false`,
@@ -75,7 +75,7 @@ off in the stand-in (`manage_packages=false`,
 Everything else runs exactly as it would live.
 
 The encrypted `vault.yml` is left out of the stand-in
-inventory unless a vault password is passed — Ansible
+inventory unless a vault password is passed. Ansible
 refuses to load an inventory that contains an encrypted
 file without one.
 

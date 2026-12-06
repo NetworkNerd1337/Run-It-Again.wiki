@@ -7,13 +7,9 @@ run Ansible before.
 
 ## The rules
 
-- **No attribution to any AI assistant anywhere.** No
-  credit lines in any file or commit message. The repo
-  reads as Ryan's project.
-- **No fixed series counts, no ordinals, no sequence
-  language.** Each series stands alone — pick any one,
-  in any order. Do not write "first/second/third", "the
-  Nth lab", "after X", or "final" in repo wording.
+- **Keep the repo self contained.** A learner should be able to
+  start here without having done any other lab repo, so do not
+  write wording that assumes one.
 - **Labs stay functional.** A lab is a thing a learner
   runs against the real fleet, not a page to read. If a
   change does not change what a learner does, it
@@ -23,7 +19,7 @@ run Ansible before.
   Never commit a real secret, a real token, or a real
   password.
 - **Pin versions.** Every pinned version must exist
-  before it is written in — check the tag or the
+  before it is written in, check the tag or the
   release first.
 - **Keep the fleet small.** Four nodes, one app. A
   change that needs a fifth node needs a good reason.
@@ -42,7 +38,7 @@ run Ansible before.
 
 A lab is a folder under `labs/` with a README, a
 `break_it.py`, a `fix_it.py`, and a `verify.py`. Copy an
-existing lab's structure — Lab 01 is the smallest
+existing lab's structure. Lab 01 is the smallest
 complete example. Add the lab to the README table, the
 wiki (Home and a new page in `docs/wiki/`), and the lab
 list in `tests/test_labs.py`. Every lab's verify must
