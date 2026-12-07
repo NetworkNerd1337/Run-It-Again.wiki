@@ -38,7 +38,7 @@ particular order.
 
 ## Out of scope
 
-- Production fleet management guides; this is a lab,
+- Production fleet management guides. This is a lab,
   not an operations runbook.
 - Real infrastructure: every lab runs on the learner's
   own laptop, against containers they own.

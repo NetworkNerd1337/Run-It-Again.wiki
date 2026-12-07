@@ -9,7 +9,7 @@ The wiki is a mirror of `docs/wiki/` in the repo. The
 pages into the GitHub wiki on every push to main that
 touches `docs/wiki/`, and on manual dispatch.
 
-Never edit pages in the wiki editor on GitHub; the
+Never edit pages in the wiki editor on GitHub. The
 next push overwrites them. To change a page, edit the
 file in `docs/wiki/` and open a pull request.
 

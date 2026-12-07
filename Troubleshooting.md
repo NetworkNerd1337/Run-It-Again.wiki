@@ -66,7 +66,7 @@ where a `template` task belongs (Lab 02). Put the
 
 ## A verify script fails after a break
 
-That is the point; the break is supposed to make it
+That is the point. The break is supposed to make it
 fail. Read which check failed: it names the symptom.
 If the verify fails on a clean repo, run
 `python labs/reset-all.py` first, then the verify again.

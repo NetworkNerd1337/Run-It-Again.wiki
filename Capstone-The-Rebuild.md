@@ -15,7 +15,7 @@ nothing until the checks prove it.
 
 ## The five bugs
 
-You know all five; each one is a lab you already did.
+You know all five. Each one is a lab you already did.
 Find them the way each lab taught you:
 
 1. **Idempotency.** The status page is deployed with

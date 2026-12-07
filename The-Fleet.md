@@ -12,7 +12,7 @@ What the reference environment is, node by node.
 | mon01 | monitor | 2223 | Monitoring and logs |
 
 Each node is an Ubuntu 24.04 container with Python 3
-and an SSH server, listening on your laptop only; every
+and an SSH server, listening on your laptop only. Every
 port is bound to `127.0.0.1`. The containers are defined
 in `docker-compose.yml` and built from
 `services/Dockerfile`. The SSH user is `ansible` on every
@@ -40,7 +40,7 @@ nothing real.
 | Database password | `db-pass-vault-7f3a9c1e` | Encrypted in `inventory/vault.yml` |
 
 The hardcoded password in Lab 06
-(`db-pass-plaintext-2b8d4e6f`) is also a demo value; it
+(`db-pass-plaintext-2b8d4e6f`) is also a demo value. It
 exists only so the lab can show what a leaked secret
 looks like, and the lab's verify proves it appears
 nowhere in the repo once fixed.

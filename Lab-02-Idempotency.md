@@ -8,14 +8,14 @@ browser is the same bug wearing a different hat.
 
 A good playbook is **idempotent**: run it once, it makes
 the change; run it again, it reports nothing changed.
-The second run is the test; if the recap still says
+The second run is the test. If the recap still says
 `changed=1`, the playbook is not describing a state, it
 is repeating an action.
 
 Ansible's modules are built for this. The `template`
 module compares the rendered file with the file on disk
 and only writes when they differ. The `shell` module
-cannot compare anything, it just runs a command, and
+cannot compare anything. It just runs a command, and
 Ansible has to report `changed` because it cannot prove
 nothing happened.
 
@@ -27,7 +27,7 @@ the `template` module. Two things go wrong at once:
 - The second run still reports `changed=1`. The
   playbook never settles.
 - The page lands unrendered. The file on the node still
-  contains `{{ app_env }}` and `{{ app_name }}`; the
+  contains `{{ app_env }}` and `{{ app_name }}`. The
   template was copied, never rendered. Open the page
   and you see the braces.
 

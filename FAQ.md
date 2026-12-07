@@ -15,7 +15,7 @@ Some YAML and a little command line helps.
 ## How long does a lab take?
 
 About 30 to 45 minutes each. The capstone takes a bit
-longer, it is five bugs at once.
+longer; it is five bugs at once.
 
 ## Why are there two web nodes?
 
